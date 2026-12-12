@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BRICKVERSE | Space Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#" aria-label="BRICKVERSE home">
+      <span class="brand-mark">BV</span>
+      <span>BRICKVERSE</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <button id="cartToggle" class="cart-toggle" type="button">
+      Cart (<span id="cartCount">0</span>)
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR SPACE. YOUR BRICKS.</p>
+        <h1>BUILD YOUR<br>OWN GALAXY.</h1>
+        <p>Explore incredible space builds and create your next interstellar adventure.</p>
+        <a href="#shop" class="primary-button">EXPLORE SETS</a>
+      </div>
+
+      <!-- Fast LEGO F1 Car Animation -->
+      <div class="hero-animation-space" aria-hidden="true">
+        <div class="f1-track">
+          <div class="speed-lines">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="lego-f1">
+            <div class="f1-rear-wing"></div>
+            <div class="f1-cockpit"></div>
+            <div class="f1-body">
+              <span class="f1-stripe"></span>
+              <span class="f1-nose"></span>
+            </div>
+            <div class="f1-front-wing"></div>
+
+            <div class="f1-wheel front-left"></div>
+            <div class="f1-wheel front-right"></div>
+            <div class="f1-wheel rear-left"></div>
+            <div class="f1-wheel rear-right"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="shop-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2>Featured Sets</h2>
+        </div>
+        <p class="demo-note">Demo store · Sample prices</p>
+      </div>
+
+      <div class="store-tools">
+        <input id="productSearch" type="search"
+          placeholder="Search your sets..."
+          aria-label="Search products">
+
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="all">All categories</option>
+        </select>
+
+        <select id="sortProducts" aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+          <option value="name">Name: A–Z</option>
+        </select>
+
+        <button id="showWishlist" class="filter-button" type="button">
+          ♡ Wishlist (<span id="wishlistCount">0</span>)
+        </button>
+      </div>
+
+      <p id="resultsMessage" class="results-message" aria-live="polite"></p>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section id="about" class="about-section">
+      <p class="eyebrow">ABOUT BRICKVERSE</p>
+      <h2>Your imagination has no limits.</h2>
+      <p>
+        BRICKVERSE is a fan-made storefront demo.
+        Prices and checkout are for demonstration only.
+        No real orders or payments are processed.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>BRICKVERSE · A fan-made demo project</p>
+  </footer>
+
+  <div id="cartBackdrop" class="cart-backdrop"></div>
+
+  <aside id="cartPanel" class="cart-panel"
+    aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-heading">
+      <div>
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h2>Your Cart</h2>
+      </div>
+      <button id="closeCart" class="icon-button" type="button"
+        aria-label="Close cart">×</button>
+    </div>
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Subtotal</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+      <button id="checkoutButton" class="primary-button full-width" type="button">
+        DEMO CHECKOUT
+      </button>
+      <p class="demo-note">Demo only. No payment will be taken.</p>
+    </div>
+  </aside>
+
+  <div id="checkoutModal" class="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true"
+      aria-labelledby="checkoutTitle">
+      <button id="closeModal" class="icon-button" type="button"
+        aria-label="Close message">×</button>
+      <p class="eyebrow">DEMO CHECKOUT</p>
+      <h2 id="checkoutTitle">Ready for launch!</h2>
+      <p>
+        This is only a website demonstration.
+        No order was placed and no payment was taken.
+      </p>
+      <button id="continueShopping" class="primary-button full-width" type="button">
+        CONTINUE SHOPPING
+      </button>
+    </div>
+  </div>
+</body>
+</html>
